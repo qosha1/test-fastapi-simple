@@ -36,3 +36,4 @@ def get_item(item_id: int):
             return item
     return {"error": "Item not found"}
 # Health check fix test - Thu Dec 11 14:51:39 PST 2025
+# ECS health check in task def - Thu Dec 11 15:24:08 PST 2025
